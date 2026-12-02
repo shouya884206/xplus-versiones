@@ -1,1 +1,1 @@
-{"codigo": 76, "version": "1.0.76", "notas": "Rutas aparte (crear, buscar, renombrar, eliminar) y botón «Seleccionar ruta» con buscador en el cliente (código GC v15)"}
+{"codigo": 77, "version": "1.0.77", "notas": "Orden de Compra Reporte: solo las órdenes de compra activas (productos y total), sin historial de facturas"}
