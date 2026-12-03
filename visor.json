@@ -1,1 +1,1 @@
-{"codigo": 38, "version": "1.0.38", "notas": "Catálogo Plus con Supabase: vinculación por código QR, existencias al instante y revisión cada 10 s para tablets viejas"}
+{"codigo": 39, "version": "1.0.39", "notas": "Catálogo: renueva la sesión sola (sin «acceso vencido» falso), el aviso en vivo se reconecta solo, reintenta las fotos que no bajaron y el aviso de carga solo sale cuando de verdad descarga"}
