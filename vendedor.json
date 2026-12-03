@@ -1,1 +1,1 @@
-{"codigo": 59, "version": "1.0.59", "notas": "Rutas aparte (crear, buscar, renombrar, eliminar) y botón «Seleccionar ruta» con buscador en el cliente (código GC v15)"}
+{"codigo": 61, "version": "1.0.61", "notas": "Supabase en las apps oficiales: Inventario, Ventas y Generador con usuario y contraseña, Catálogo por QR, migración por paquetes reanudable, contraseñas visibles en Empleados, límites del plan Pro"}
