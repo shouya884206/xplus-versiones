@@ -1,1 +1,1 @@
-{"codigo": 81, "version": "1.0.81", "notas": "Fotos del Catálogo: estado fijo en Configuración (van X de Y, faltan, porcentaje, terminado) y aviso de Productos con el total"}
+{"codigo": 82, "version": "1.0.82", "notas": "Catálogo: cualquier administrador publica los cambios (vínculo compartido en Supabase) y no se publica la foto pequeña mientras la HD se sube"}
