@@ -1,1 +1,1 @@
-{"codigo": 77, "version": "1.0.77", "notas": "Orden de Compra Reporte: solo las órdenes de compra activas (productos y total), sin historial de facturas"}
+{"codigo": 79, "version": "1.0.79", "notas": "Supabase en las apps oficiales: Inventario, Ventas y Generador con usuario y contraseña, Catálogo por QR, migración por paquetes reanudable, contraseñas visibles en Empleados, límites del plan Pro"}
