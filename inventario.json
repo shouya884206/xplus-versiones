@@ -1,1 +1,1 @@
-{"codigo": 79, "version": "1.0.79", "notas": "Supabase en las apps oficiales: Inventario, Ventas y Generador con usuario y contraseña, Catálogo por QR, migración por paquetes reanudable, contraseñas visibles en Empleados, límites del plan Pro"}
+{"codigo": 80, "version": "1.0.80", "notas": "Se quitan «Vendedores en ruta» (Inventario) y «Mi ruta» (Ventas) de las apps de la Tienda: quedan solo en las de prueba"}
