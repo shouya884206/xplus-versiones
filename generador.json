@@ -1,1 +1,1 @@
-{"codigo": 19, "version": "1.0.19", "notas": "Vuelta a Apps Script (versión de antes de Firebase); recupera solo el enlace de Apps Script guardado"}
+{"codigo": 21, "version": "1.0.21", "notas": "Supabase en las apps oficiales: Inventario, Ventas y Generador con usuario y contraseña, Catálogo por QR, migración por paquetes reanudable, contraseñas visibles en Empleados, límites del plan Pro"}
