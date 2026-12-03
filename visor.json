@@ -1,1 +1,1 @@
-{"codigo": 36, "version": "1.0.36", "notas": "Existencias más rápidas: el Catálogo pide solo las existencias cada 10 s (necesita código GC v13) y funciona en tablets viejas"}
+{"codigo": 38, "version": "1.0.38", "notas": "Catálogo Plus con Supabase: vinculación por código QR, existencias al instante y revisión cada 10 s para tablets viejas"}
