@@ -1,1 +1,1 @@
-{"codigo": 84, "version": "1.0.84", "notas": "Inventario: «Comparar con Supabase» en Configuración (encuentra y corrige registros distintos entre el teléfono y el servidor) y aviso si un registro no se puede subir"}
+{"codigo": 85, "version": "1.0.85", "notas": "Las líneas de las facturas ya no suben la copia de la foto del producto: las ventas grandes (más de 1 MB) no se subían y se apartaban sin aviso; Comparar con Supabase avisa si algo no se pudo subir"}
