@@ -1,1 +1,1 @@
-{"codigo": 83, "version": "1.0.83", "notas": "Supabase v11: espacio de Smile Capital y XPLUS Respaldo v4 con Smile Capital"}
+{"codigo": 84, "version": "1.0.84", "notas": "Inventario: «Comparar con Supabase» en Configuración (encuentra y corrige registros distintos entre el teléfono y el servidor) y aviso si un registro no se puede subir"}
