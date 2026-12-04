@@ -1,1 +1,1 @@
-{"codigo": 51, "version": "1.0.51", "notas": "Mora estricta por período solo en las facturas que la activan (Editar desembolso); todas las demás vuelven a la regla anterior"}
+{"codigo": 52, "version": "1.0.52", "notas": "Smile Capital con Supabase: usuario y contraseña, cambios al instante, migración desde Apps Script, respaldo diario y espacio usado"}
