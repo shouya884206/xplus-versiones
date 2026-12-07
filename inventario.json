@@ -1,1 +1,1 @@
-{"codigo": 85, "version": "1.0.85", "notas": "Las líneas de las facturas ya no suben la copia de la foto del producto: las ventas grandes (más de 1 MB) no se subían y se apartaban sin aviso; Comparar con Supabase avisa si algo no se pudo subir"}
+{"codigo": 86, "version": "1.0.86", "notas": "Inventario: Estado de Resultado (elegir categorías) y Panel Financiero en Reportes con período semanal/quincenal/mensual, con o sin crédito y PDF"}
