@@ -1,1 +1,1 @@
-{"codigo": 63, "version": "1.0.63", "notas": "Las líneas de las facturas ya no suben la copia de la foto del producto: las ventas grandes (más de 1 MB) no se subían y se apartaban sin aviso; Comparar con Supabase avisa si algo no se pudo subir"}
+{"codigo": 64, "version": "1.0.64", "notas": "Imprimir: detecta Impresora XPLUS e imprime directo (antes siempre salía el menú de elegir app)"}
