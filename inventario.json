@@ -1,1 +1,1 @@
-{"codigo": 86, "version": "1.0.86", "notas": "Inventario: Estado de Resultado (elegir categorías) y Panel Financiero en Reportes con período semanal/quincenal/mensual, con o sin crédito y PDF"}
+{"codigo": 87, "version": "1.0.87", "notas": "Inventario: categorías de ingreso y de gasto independientes (crear, cambiar nombre y eliminar con aviso si tienen registros) y vista previa del PDF del Panel Financiero"}
