@@ -1,1 +1,1 @@
-{"codigo": 2, "version": "1.0.2", "notas": "Empaque: imprimir etiqueta con nombre y dirección del cliente en la mini impresora (Impresora XPLUS)"}
+{"codigo": 3, "version": "1.0.3", "notas": "Imprimir: detecta Impresora XPLUS e imprime directo (antes siempre salía el menú de elegir app)"}
