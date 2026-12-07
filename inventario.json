@@ -1,1 +1,1 @@
-{"codigo": 89, "version": "1.0.89", "notas": "Imprimir: detecta Impresora XPLUS e imprime directo (antes siempre salía el menú de elegir app)"}
+{"codigo": 90, "version": "1.0.90", "notas": "Inventario: Producto Inventario Resumen con fotos y porcentajes (1 por fila en teléfono, 2 en tablet) y ganancia bruta en la ficha del vendedor"}
