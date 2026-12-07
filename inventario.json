@@ -1,1 +1,1 @@
-{"codigo": 87, "version": "1.0.87", "notas": "Inventario: categorías de ingreso y de gasto independientes (crear, cambiar nombre y eliminar con aviso si tienen registros) y vista previa del PDF del Panel Financiero"}
+{"codigo": 88, "version": "1.0.88", "notas": "Inventario: PDF de ingresos y gastos extra en Reportes (todas las categorías o una sola, con Ver PDF y Compartir PDF)"}
