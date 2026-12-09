@@ -1,1 +1,1 @@
-{"codigo": 93, "version": "1.0.93", "notas": "Orden automática: muestra el costo por producto, el subtotal por proveedor y el dinero necesario antes de generar"}
+{"codigo": 94, "version": "1.0.94", "notas": "Catálogo: un solo código QR (se guarda para todos los administradores); ver el QR ya no anula el acceso, solo «Anular acceso»"}
