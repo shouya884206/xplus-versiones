@@ -1,1 +1,1 @@
-{"codigo": 65, "version": "1.0.65", "notas": "Rendimiento y Comisiones de vendedores (Reportes en Inventario, Mi Rendimiento en Ventas); Inventario Resumen solo con existencia"}
+{"codigo": 66, "version": "1.0.66", "notas": "Cotización pasa a llamarse Preventa; filtro de días (Hoy por defecto) con total en Preventas; la autoorden se junta con la orden pendiente del proveedor; Comprobar pendientes en el filtro de Órdenes de compra"}
