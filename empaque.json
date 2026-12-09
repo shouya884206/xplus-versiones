@@ -1,1 +1,1 @@
-{"codigo": 4, "version": "1.0.4", "notas": "Imprimir: detecta Impresora XPLUS e imprime directo (antes siempre salía el menú de elegir app)"}
+{"codigo": 5, "version": "1.0.5", "notas": "Cotización pasa a llamarse Preventa; filtro de días (Hoy por defecto) con total en Preventas; la autoorden se junta con la orden pendiente del proveedor; Comprobar pendientes en el filtro de Órdenes de compra"}
