@@ -1,1 +1,1 @@
-{"codigo": 1, "version": "1.0.1", "notas": "Nueva app Fotos XPLUS: cambiar fotos de productos (Por cambiar / Ya cambiadas), subida en HD al Catálogo y sin perder el lugar en la lista"}
+{"codigo": 2, "version": "1.0.2", "notas": "Fotos HD: la limpieza ya no borra con productos incompletos ni en Fotos/Empaque; recupera las HD faltantes desde el respaldo de Drive (script v5)"}
