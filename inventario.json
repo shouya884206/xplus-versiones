@@ -1,1 +1,1 @@
-{"codigo": 94, "version": "1.0.94", "notas": "Catálogo: un solo código QR (se guarda para todos los administradores); ver el QR ya no anula el acceso, solo «Anular acceso»"}
+{"codigo": 95, "version": "1.0.95", "notas": "Fotos HD: la limpieza ya no borra con productos incompletos ni en Fotos/Empaque; recupera las HD faltantes desde el respaldo de Drive (script v5)"}
