@@ -1,1 +1,1 @@
-{"codigo": 66, "version": "1.0.66", "notas": "Cotización pasa a llamarse Preventa; filtro de días (Hoy por defecto) con total en Preventas; la autoorden se junta con la orden pendiente del proveedor; Comprobar pendientes en el filtro de Órdenes de compra"}
+{"codigo": 67, "version": "1.0.67", "notas": "Venta/preventa: la información del producto ya no muestra el costo (solo en compras y órdenes)"}
