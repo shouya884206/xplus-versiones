@@ -1,1 +1,1 @@
-{"codigo": 10, "version": "1.0.10", "notas": "Empaque: «Corte» en el menú (con confirmación) para ocultar los pedidos nuevos mientras se empaca"}
+{"codigo": 11, "version": "1.0.11", "notas": "Empaque: el corte toma los pedidos que ya estaban en el teléfono (los que llegan tarde sin señal quedan ocultos)"}
