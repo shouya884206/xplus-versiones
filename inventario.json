@@ -1,1 +1,1 @@
-{"codigo": 96, "version": "1.0.96", "notas": "Venta/preventa: la información del producto ya no muestra el costo (solo en compras y órdenes)"}
+{"codigo": 97, "version": "1.0.97", "notas": "Rendimiento solo actualiza el avance (merge) y espera a bajar los datos; repara el usuario de las fichas de empleados desde sus cuentas"}
