@@ -1,1 +1,1 @@
-{"codigo": 54, "version": "1.0.54", "notas": "Smile Capital: castigo por mora (la comisión por desembolso de clientes en mora es para la empresa) y comisión por cobro configurable para clientes en mora"}
+{"codigo": 55, "version": "1.0.55", "notas": "Smile Capital: la comisión por desembolso (2 %) siempre se le cobra al cliente y sale en la factura; lo que gana el promotor se guarda aparte (castigo por mora sigue enviándola a la empresa)"}
