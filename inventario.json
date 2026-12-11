@@ -1,1 +1,1 @@
-{"codigo": 97, "version": "1.0.97", "notas": "Rendimiento solo actualiza el avance (merge) y espera a bajar los datos; repara el usuario de las fichas de empleados desde sus cuentas"}
+{"codigo": 98, "version": "1.0.98", "notas": "Compras: al recibir una orden se elige contado o crédito; editar una compra a crédito quita el pago de contado"}
