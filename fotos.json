@@ -1,1 +1,1 @@
-{"codigo": 2, "version": "1.0.2", "notas": "Fotos HD: la limpieza ya no borra con productos incompletos ni en Fotos/Empaque; recupera las HD faltantes desde el respaldo de Drive (script v5)"}
+{"codigo": 3, "version": "1.0.3", "notas": "Revisión de existencias: apartados de más regresan a Falta (SQL v13)"}
