@@ -1,1 +1,1 @@
-{"codigo": 98, "version": "1.0.98", "notas": "Compras: al recibir una orden se elige contado o crédito; editar una compra a crédito quita el pago de contado"}
+{"codigo": 101, "version": "1.0.101", "notas": "Revisión de existencias: apartados de más regresan a Falta (SQL v13)"}
