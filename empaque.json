@@ -1,1 +1,1 @@
-{"codigo": 13, "version": "1.0.13", "notas": "Empaque: el buscador también encuentra por producto y muestra cuánto lleva cada preventa"}
+{"codigo": 14, "version": "1.0.14", "notas": "Revisión de existencias: apartados de más regresan a Falta (SQL v13)"}
