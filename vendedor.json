@@ -1,1 +1,1 @@
-{"codigo": 67, "version": "1.0.67", "notas": "Venta/preventa: la información del producto ya no muestra el costo (solo en compras y órdenes)"}
+{"codigo": 70, "version": "1.0.70", "notas": "Revisión de existencias: apartados de más regresan a Falta (SQL v13)"}
